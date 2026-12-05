@@ -1,0 +1,131 @@
+{
+  "confusion_matrix": {
+    "TP": 86,
+    "FP": 0,
+    "FN": 0,
+    "TN": 3919
+  },
+  "pairwise": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "rejection_rate": 0.0,
+    "raw_rejection_rate": 0.17777777777777778,
+    "thresholds": {
+      "precision_min": 0.9,
+      "recall_min": 0.85,
+      "rejection_max": 0.15
+    }
+  },
+  "counts": {
+    "total_cases": 90,
+    "decidable_cases": 74,
+    "rejected_cases": 16,
+    "total_pairs": 4005,
+    "positive_pairs": 86,
+    "undecided_pairs": 1304
+  },
+  "by_rule": {
+    "R3:l1_error_code": {
+      "cases": 30,
+      "groups": 6,
+      "pairs": 2235,
+      "FP": 0,
+      "FN": 0
+    },
+    "R4:l2_concept_template": {
+      "cases": 29,
+      "groups": 12,
+      "pairs": 2175,
+      "FP": 0,
+      "FN": 0
+    },
+    "R5:insufficient_evidence": {
+      "cases": 16,
+      "groups": 0,
+      "pairs": 1304,
+      "FP": 0,
+      "FN": 0
+    },
+    "R9:singleton": {
+      "cases": 15,
+      "groups": 15,
+      "pairs": 1230,
+      "FP": 0,
+      "FN": 0
+    }
+  },
+  "by_subtype": {
+    "同根因措辞完全不同": {
+      "cases": 20,
+      "pairs": 1590,
+      "FP": 0,
+      "FN": 0,
+      "rejected": 0,
+      "rejected_ids": []
+    },
+    "字段缺失/编码异常": {
+      "cases": 8,
+      "pairs": 684,
+      "FP": 0,
+      "FN": 0,
+      "rejected": 8,
+      "rejected_ids": [
+        "NEG-FIELD-01",
+        "NEG-FIELD-02",
+        "NEG-FIELD-03",
+        "NEG-FIELD-04",
+        "NEG-FIELD-05",
+        "NEG-FIELD-06",
+        "NEG-FIELD-07",
+        "NEG-FIELD-08"
+      ]
+    },
+    "应拒判": {
+      "cases": 8,
+      "pairs": 684,
+      "FP": 0,
+      "FN": 0,
+      "rejected": 8,
+      "rejected_ids": [
+        "NEG-REFUSE-01",
+        "NEG-REFUSE-02",
+        "NEG-REFUSE-03",
+        "NEG-REFUSE-04",
+        "NEG-REFUSE-05",
+        "NEG-REFUSE-06",
+        "NEG-REFUSE-07",
+        "NEG-REFUSE-08"
+      ]
+    },
+    "措辞相近根因不同": {
+      "cases": 15,
+      "pairs": 1230,
+      "FP": 0,
+      "FN": 0,
+      "rejected": 0,
+      "rejected_ids": []
+    },
+    "时间戳乱序": {
+      "cases": 5,
+      "pairs": 435,
+      "FP": 0,
+      "FN": 0,
+      "rejected": 0,
+      "rejected_ids": []
+    },
+    "重复投递": {
+      "cases": 4,
+      "pairs": 350,
+      "FP": 0,
+      "FN": 0,
+      "rejected": 0,
+      "rejected_ids": []
+    }
+  },
+  "worst_subtype": null,
+  "misjudgments": [],
+  "metric_definitions": {
+    "rejection_rate": "拒判＝判为 undecidable 或不产出判定；分母为金标准中可判的样本（expected_verdict != undecidable），避免金标准自带的 16 条 undecidable 把指标天然推高。raw_rejection_rate 给出拒判/总样例的原始比值。",
+    "pair_verdict": "任一端被拒判则该对不计为同组（truth 为同组时记 FN）；两端同组指纹且均未拒判才预测同组。"
+  }
+}

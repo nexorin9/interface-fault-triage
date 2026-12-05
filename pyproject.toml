@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interface-fault-triage"
+version = "0.1.0"
+description = "接口故障归因与原文检索：把昨夜接口调用流水变成一份厂商认账的取证包"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "ChaosForge" }]
+keywords = ["hospital-it", "esb", "incident-triage", "evidence-pack"]
+
+dependencies = [
+    "click>=8.1",
+    "requests>=2.31",
+    "openpyxl>=3.1",
+    "SQLAlchemy>=2.0",
+    "pydantic>=2.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+fault-triage = "fault_triage.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

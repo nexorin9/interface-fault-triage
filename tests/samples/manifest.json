@@ -1,0 +1,48 @@
+{
+  "generator": "scripts/gen_flow_samples.py",
+  "seed": 7,
+  "rows": 40,
+  "note": "本清单由合成生成器产出；金标准必须人工标注，不得由本脚本生成。",
+  "dirty_shapes": [
+    "多表头：前两行说明性文字，第三行是列名",
+    "GB18030 生僻字 𠮷 龘 齾",
+    "字段缺失、额外列、空行、末行截断",
+    "秒 / 毫秒混用",
+    "引号内换行的多行错误描述"
+  ],
+  "files": [
+    {
+      "name": "flow_seed7_40.jsonl",
+      "format": "jsonl",
+      "seed": 7,
+      "rows": 40,
+      "data_rows": 40,
+      "logical_lines": 42,
+      "physical_lines": 42,
+      "bytes": 21853,
+      "sha256": "2ede1eaa9ab7ba46eaae430805462ea2f17e4d55eb5332e629ffba02cba01c17"
+    },
+    {
+      "name": "flow_seed7_40.csv",
+      "format": "csv",
+      "seed": 7,
+      "rows": 40,
+      "data_rows": 40,
+      "logical_lines": 42,
+      "physical_lines": 44,
+      "bytes": 5971,
+      "sha256": "fbae334e70dbb1a95325e852124fd5e6b491e7b04ba37b29a4bc686933571eb4"
+    },
+    {
+      "name": "flow_seed7_40.xlsx",
+      "format": "xlsx",
+      "seed": 7,
+      "rows": 40,
+      "data_rows": 40,
+      "logical_lines": 42,
+      "physical_lines": 36,
+      "bytes": 8424,
+      "sha256": "757d50b96e87f4fa9380d1a1254f1acb538cdec924e9c4b01cb8b38d659486a7"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+﻿dimension,key,tp,fp,fn,tn,precision,recall,rejection_rate,cases,groups,pairs
+confusion,pairwise,86,0,0,3919,1.0,1.0,0.0,90,,4005
+rule,R3:l1_error_code,,0,0,,,,,30,6,2235
+rule,R4:l2_concept_template,,0,0,,,,,29,12,2175
+rule,R5:insufficient_evidence,,0,0,,,,,16,0,1304
+rule,R9:singleton,,0,0,,,,,15,15,1230
+subtype,同根因措辞完全不同,,0,0,,,,,20,,1590
+subtype,字段缺失/编码异常,,0,0,,,,,8,,684
+subtype,应拒判,,0,0,,,,,8,,684
+subtype,措辞相近根因不同,,0,0,,,,,15,,1230
+subtype,时间戳乱序,,0,0,,,,,5,,435
+subtype,重复投递,,0,0,,,,,4,,350

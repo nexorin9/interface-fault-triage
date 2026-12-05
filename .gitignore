@@ -1,0 +1,35 @@
+# 运行时产物与缓存（不发布）
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+node_modules/
+target/
+dist/
+build/
+coverage/
+.next/
+data/
+logs/
+state/
+out/
+tmp/
+temp/
+.cache/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.pytest_tmp/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# round 元数据，不进产品仓库
+score.json
+
+# 注意：qrcode.jpg 是 README 关注区块引用的图片，不得排除

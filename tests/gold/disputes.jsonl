@@ -1,0 +1,12 @@
+{"case_id":"POS-DB-02","verdict_a":"undecidable","verdict_b":"same_root_cause","resolution":"same_root_cause","rationale":"标注人 A 认为描述未写数据库名故存疑；仲裁核对已结工单 ITSM-88231 的原始报文，确认连接对象为 HIS-CORE-01，与 POS-DB-01 同组，采纳 B","arbitrator":"arbitrator-03"}
+{"case_id":"NEG-SIM-01","verdict_a":"same_root_cause","verdict_b":"different_root_cause","resolution":"different_root_cause","rationale":"refused 是建链阶段被拒、reset 是已建链后被重置，责任方与处置动作不同；采纳 B 的不同根因判定","arbitrator":"arbitrator-03"}
+{"case_id":"NEG-SIM-03","verdict_a":"same_root_cause","verdict_b":"different_root_cause","resolution":"different_root_cause","rationale":"超时是本地阈值触发、504 是下游明确应答，整改责任不同；采纳 B","arbitrator":"arbitrator-03"}
+{"case_id":"NEG-SIM-11","verdict_a":"different_root_cause","verdict_b":"same_root_cause","resolution":"different_root_cause","rationale":"积压属消费能力不足、掉线属进程存活问题，虽都表现为消息滞留但根因不同；维持 A","arbitrator":"arbitrator-03"}
+{"case_id":"NEG-FAR-02","verdict_a":"different_root_cause","verdict_b":"same_root_cause","resolution":"same_root_cause","rationale":"480 秒与 8 分钟是同一时间偏差的两种写法，签名窗口外的结论一致；采纳 B","arbitrator":"arbitrator-03"}
+{"case_id":"NEG-FAR-14","verdict_a":"same_root_cause","verdict_b":"undecidable","resolution":"same_root_cause","rationale":"无消费者记录即订阅丢失的直接证据，结合 NEG-FAR-13 的订阅关系丢失可定同一根因；采纳 A","arbitrator":"arbitrator-03"}
+{"case_id":"NEG-REFUSE-01","verdict_a":"same_root_cause","verdict_b":"undecidable","resolution":"undecidable","rationale":"证书与令牌两条线索并存且无原始报文，任何择一都是臆断；采纳 B 的拒判","arbitrator":"arbitrator-03"}
+{"case_id":"NEG-REFUSE-05","verdict_a":"different_root_cause","verdict_b":"undecidable","resolution":"undecidable","rationale":"同一 trace 下两条结论互相矛盾，缺少可裁决的第三方证据；采纳 B 的拒判","arbitrator":"arbitrator-03"}
+{"case_id":"NEG-FIELD-02","verdict_a":"same_root_cause","verdict_b":"undecidable","resolution":"undecidable","rationale":"医保结算白名单接口缺 trace_id，无法满足逐条溯源要求；按证据不足口径采纳 B","arbitrator":"arbitrator-03"}
+{"case_id":"NEG-FIELD-03","verdict_a":"same_root_cause","verdict_b":"undecidable","resolution":"undecidable","rationale":"生僻字转码后出现替换符，原文不可逐字复现；拒判并要求回查原始字节，采纳 B","arbitrator":"arbitrator-03"}
+{"case_id":"NEG-TS-02","verdict_a":"different_root_cause","verdict_b":"same_root_cause","resolution":"same_root_cause","rationale":"时间排在窗口最前属于写库延迟造成的表观乱序，错误描述与熔断窗口一致；采纳 B","arbitrator":"arbitrator-03"}
+{"case_id":"NEG-DUP-01","verdict_a":"different_root_cause","verdict_b":"same_root_cause","resolution":"same_root_cause","rationale":"三次投递共用同一 trace 且错误描述逐字相同，应去重而非算三个根因；采纳 B","arbitrator":"arbitrator-03"}
